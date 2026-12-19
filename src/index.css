@@ -1,0 +1,247 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Cohesive Midnight Slate Dark Theme for all workspace views & modals (leaves PulpitMode & FullscreenPresenter independent) */
+.kerygma-shell-dark {
+  background-color: #0b1120;
+  color: #f1f5f9;
+}
+
+.kerygma-shell-dark .bg-white,
+.kerygma-shell-dark .bg-white\/95 {
+  background-color: #131c2e !important;
+}
+
+.kerygma-shell-dark .bg-stone-50,
+.kerygma-shell-dark .bg-stone-50\/70 {
+  background-color: #0f172a !important;
+}
+
+.kerygma-shell-dark .bg-stone-100,
+.kerygma-shell-dark .bg-stone-200\/70 {
+  background-color: #1b263b !important;
+}
+
+.kerygma-shell-dark .border-stone-100 {
+  border-color: #1e293b !important;
+}
+
+.kerygma-shell-dark .border-stone-200,
+.kerygma-shell-dark .border-stone-200\/70 {
+  border-color: #26334a !important;
+}
+
+.kerygma-shell-dark .border-stone-300 {
+  border-color: #334155 !important;
+}
+
+.kerygma-shell-dark .divide-stone-100 > :not(:last-child),
+.kerygma-shell-dark .divide-stone-200 > :not(:last-child) {
+  border-color: #243045 !important;
+}
+
+.kerygma-shell-dark .text-slate-900 {
+  color: #f8fafc !important;
+}
+
+.kerygma-shell-dark .text-slate-800 {
+  color: #e2e8f0 !important;
+}
+
+.kerygma-shell-dark .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+.kerygma-shell-dark .text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+.kerygma-shell-dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.kerygma-shell-dark .text-stone-700 {
+  color: #cbd5e1 !important;
+}
+
+/* Soft tinted pills & highlights adapted for dark mode */
+.kerygma-shell-dark .bg-amber-50,
+.kerygma-shell-dark .bg-amber-50\/40,
+.kerygma-shell-dark .bg-amber-50\/50,
+.kerygma-shell-dark .bg-amber-50\/60,
+.kerygma-shell-dark .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+
+.kerygma-shell-dark .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.22) !important;
+}
+
+.kerygma-shell-dark .text-amber-700,
+.kerygma-shell-dark .text-amber-800,
+.kerygma-shell-dark .text-amber-900 {
+  color: #fbbf24 !important;
+}
+
+.kerygma-shell-dark .border-amber-200,
+.kerygma-shell-dark .border-amber-300 {
+  border-color: rgba(245, 158, 11, 0.35) !important;
+}
+
+.kerygma-shell-dark .bg-indigo-50,
+.kerygma-shell-dark .bg-indigo-100 {
+  background-color: rgba(99, 102, 241, 0.18) !important;
+}
+
+.kerygma-shell-dark .text-indigo-600,
+.kerygma-shell-dark .text-indigo-700,
+.kerygma-shell-dark .text-indigo-800 {
+  color: #a5b4fc !important;
+}
+
+.kerygma-shell-dark .border-indigo-200 {
+  border-color: rgba(129, 140, 248, 0.35) !important;
+}
+
+.kerygma-shell-dark .bg-emerald-50,
+.kerygma-shell-dark .bg-emerald-50\/40,
+.kerygma-shell-dark .bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.kerygma-shell-dark .text-emerald-700,
+.kerygma-shell-dark .text-emerald-800 {
+  color: #6ee7b7 !important;
+}
+
+.kerygma-shell-dark .border-emerald-200,
+.kerygma-shell-dark .border-emerald-200\/70 {
+  border-color: rgba(52, 211, 153, 0.32) !important;
+}
+
+.kerygma-shell-dark .bg-rose-50 {
+  background-color: rgba(244, 63, 94, 0.16) !important;
+}
+
+.kerygma-shell-dark .text-rose-600,
+.kerygma-shell-dark .text-rose-800 {
+  color: #fda4af !important;
+}
+
+.kerygma-shell-dark .border-rose-200 {
+  border-color: rgba(251, 113, 133, 0.35) !important;
+}
+
+.kerygma-shell-dark .bg-sky-100 {
+  background-color: rgba(56, 189, 248, 0.18) !important;
+}
+.kerygma-shell-dark .text-sky-800 {
+  color: #7dd3fc !important;
+}
+.kerygma-shell-dark .border-sky-200 {
+  border-color: rgba(56, 189, 248, 0.32) !important;
+}
+
+.kerygma-shell-dark .bg-purple-100 {
+  background-color: rgba(192, 132, 252, 0.18) !important;
+}
+.kerygma-shell-dark .text-purple-800 {
+  color: #d8b4fe !important;
+}
+.kerygma-shell-dark .border-purple-200 {
+  border-color: rgba(192, 132, 252, 0.32) !important;
+}
+
+.kerygma-shell-dark .bg-teal-100 {
+  background-color: rgba(45, 212, 191, 0.18) !important;
+}
+.kerygma-shell-dark .text-teal-800 {
+  color: #5eead4 !important;
+}
+.kerygma-shell-dark .border-teal-200 {
+  border-color: rgba(45, 212, 191, 0.32) !important;
+}
+
+/* Primary dark buttons stay clearly visible against dark cards */
+.kerygma-shell-dark .bg-slate-900 {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* High-contrast amber primary buttons in Dark Mode (WCAG AAA ~9.6:1 contrast) */
+.kerygma-shell-dark .bg-amber-600 {
+  background-color: #f59e0b !important;
+  color: #0f172a !important;
+}
+.kerygma-shell-dark .bg-amber-600:hover,
+.kerygma-shell-dark .hover\:bg-amber-700:hover {
+  background-color: #fbbf24 !important;
+  color: #0f172a !important;
+}
+
+.kerygma-shell-dark .hover\:bg-stone-50:hover,
+.kerygma-shell-dark .hover\:bg-stone-100:hover,
+.kerygma-shell-dark .hover\:bg-stone-200:hover {
+  background-color: #223047 !important;
+}
+
+.kerygma-shell-dark .hover\:bg-amber-50:hover,
+.kerygma-shell-dark .hover\:bg-amber-50\/40:hover,
+.kerygma-shell-dark .hover\:bg-amber-100:hover {
+  background-color: rgba(245, 158, 11, 0.24) !important;
+}
+
+.kerygma-shell-dark input:not([type='checkbox']):not([type='range']):not([type='color']),
+.kerygma-shell-dark textarea,
+.kerygma-shell-dark select {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+.kerygma-shell-dark input::placeholder,
+.kerygma-shell-dark textarea::placeholder {
+  color: #64748b;
+}
+
+.kerygma-shell-dark select option {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+/* Safe area padding for mobile PWA bottom navigation */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}

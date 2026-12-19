@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1e293b" />
+    <meta name="description" content="Kerygma — Aplicativo local-first para preparação de sermões, slides, histórico de igrejas e modo púlpito." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Kerygma — Sermões, Slides & Púlpito</title>
+    <script>
+      (function () {
+        var saved = localStorage.getItem('kerygma-ui-theme');
+        if (saved !== 'light') document.documentElement.classList.add('dark');
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f8f7f4] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased selection:bg-amber-300 selection:text-slate-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
