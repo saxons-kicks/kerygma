@@ -82,7 +82,7 @@ export function LogPreachingModal({
       >
         <div className="flex items-center justify-between px-6 py-4 border-b border-stone-200 bg-stone-50">
           <h2 className="text-lg font-bold text-slate-900">Registrar Pregação</h2>
-          <button type="button" onClick={onClose} className="p-1.5 rounded-lg text-slate-500 hover:bg-stone-200 cursor-pointer">
+          <button type="button" onClick={onClose} aria-label="Fechar" className="p-1.5 rounded-lg text-slate-500 hover:bg-stone-200 cursor-pointer">
             <X className="w-5 h-5" />
           </button>
         </div>
@@ -91,6 +91,7 @@ export function LogPreachingModal({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Sermão *</label>
             <select
+              aria-label="Sermão"
               required
               value={sermonId}
               onChange={(e) => setSermonId(e.target.value)}
@@ -107,6 +108,7 @@ export function LogPreachingModal({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Igreja / Local *</label>
             <select
+              aria-label="Igreja / Local"
               value={churches.length === 0 ? '__new__' : churchId}
               onChange={(e) => setChurchId(e.target.value)}
               className="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white"
@@ -124,6 +126,7 @@ export function LogPreachingModal({
             <div>
               <label className="block text-xs font-semibold text-slate-600 mb-1">Nome da Nova Igreja *</label>
               <input
+                aria-label="Nome da Nova Igreja"
                 required
                 value={newChurchName}
                 onChange={(e) => setNewChurchName(e.target.value)}
@@ -150,6 +153,7 @@ export function LogPreachingModal({
             <div>
               <label className="block text-xs font-semibold text-slate-600 mb-1">Data *</label>
               <input
+                aria-label="Data da pregação"
                 type="date"
                 required
                 value={preachedAt}
@@ -160,6 +164,7 @@ export function LogPreachingModal({
             <div>
               <label className="block text-xs font-semibold text-slate-600 mb-1">Duração Real (min)</label>
               <input
+                aria-label="Duração real em minutos"
                 type="number"
                 min={1}
                 max={180}
@@ -174,6 +179,7 @@ export function LogPreachingModal({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Ocasião / Culto</label>
             <select
+              aria-label="Ocasião / Culto"
               value={occasion}
               onChange={(e) => setOccasion(e.target.value)}
               className="w-full px-3 py-2 rounded-xl border border-stone-300 text-sm bg-white"
@@ -189,6 +195,7 @@ export function LogPreachingModal({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Notas Pós-Pregação</label>
             <textarea
+              aria-label="Notas pós-pregação"
               rows={3}
               value={postNotes}
               onChange={(e) => setPostNotes(e.target.value)}
@@ -209,7 +216,7 @@ export function LogPreachingModal({
           <button
             type="submit"
             disabled={!selectedSermon}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold bg-amber-600 text-white hover:bg-amber-700 disabled:opacity-50 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold bg-amber-700 text-white hover:bg-amber-800 disabled:opacity-50 cursor-pointer"
           >
             <CheckCircle2 className="w-4 h-4" />
             Salvar Registro

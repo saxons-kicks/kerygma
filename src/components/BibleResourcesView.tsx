@@ -423,6 +423,7 @@ export function BibleResourcesView({
                     </span>
                     <button
                       type="button"
+                      aria-label={`Excluir recurso ${r.title}`}
                       onClick={() => handleDeleteResource(r.id)}
                       className="p-1 text-slate-400 hover:text-rose-600 cursor-pointer"
                     >

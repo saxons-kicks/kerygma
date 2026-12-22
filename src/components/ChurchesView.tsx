@@ -240,6 +240,7 @@ export function ChurchesView({ churches, sermons, logs, onOpenSermon, onOpenLogM
                     </div>
                     <button
                       type="button"
+                      aria-label={`Excluir igreja ${c.name}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         handleDeleteChurch(c);

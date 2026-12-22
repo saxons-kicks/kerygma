@@ -412,6 +412,7 @@ export function SermonWorkspace({
               #{tg}
               <button
                 type="button"
+                aria-label={`Remover tag ${tg}`}
                 onClick={() => onUpdateSermon({ tags: sermon.tags.filter((x) => x !== tg) })}
                 className="text-slate-400 hover:text-rose-600 cursor-pointer"
               >
@@ -517,6 +518,7 @@ export function SermonWorkspace({
                       </button>
                       <button
                         type="button"
+                        aria-label={`Excluir bloco ${block.title}`}
                         onClick={() => handleDeleteBlock(block.id)}
                         className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 cursor-pointer"
                       >

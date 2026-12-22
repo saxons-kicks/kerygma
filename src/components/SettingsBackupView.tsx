@@ -87,7 +87,7 @@ export function SettingsBackupView({
     <div className="space-y-6 max-w-4xl">
       <div>
         <h1 className="text-2xl font-bold text-slate-900 tracking-tight">Backup & Configurações</h1>
-        <p className="text-sm text-slate-500">
+        <p className="text-sm text-slate-600">
           O Kerygma guarda tudo 100% offline no seu aparelho (custo R$ 0). Use o backup `.zip` para sincronizar PC ↔ celular ou guardar uma cópia no OneDrive/Google Drive.
         </p>
       </div>
@@ -174,7 +174,7 @@ export function SettingsBackupView({
                 onClick={() => onUpdateSettings({ uiTheme: 'dark' })}
                 className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-semibold transition cursor-pointer ${
                   (settings.uiTheme ?? 'dark') === 'dark'
-                    ? 'bg-amber-600 text-white shadow-xs'
+                    ? 'bg-amber-800 text-white shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -186,7 +186,7 @@ export function SettingsBackupView({
                 onClick={() => onUpdateSettings({ uiTheme: 'light' })}
                 className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-semibold transition cursor-pointer ${
                   settings.uiTheme === 'light'
-                    ? 'bg-amber-600 text-white shadow-xs'
+                    ? 'bg-amber-800 text-white shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -199,6 +199,7 @@ export function SettingsBackupView({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Seu Nome (rodapé de capa dos slides)</label>
             <input
+              aria-label="Seu Nome"
               value={settings.preacherName}
               onChange={(e) => onUpdateSettings({ preacherName: e.target.value })}
               placeholder="Ex.: Mateus Meneses"
@@ -209,6 +210,7 @@ export function SettingsBackupView({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Contexto de Cultos Padrão</label>
             <select
+              aria-label="Contexto de Cultos Padrão"
               value={settings.defaultContext}
               onChange={(e) => handleContextChange(e.target.value as ChurchPresetContext)}
               className="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm bg-white"
@@ -221,6 +223,7 @@ export function SettingsBackupView({
           <div>
             <label className="block text-xs font-semibold text-slate-600 mb-1">Tema Visual Padrão para Novos Sermões</label>
             <select
+              aria-label="Tema Visual Padrão para Novos Sermões"
               value={settings.defaultThemeId}
               onChange={(e) => onUpdateSettings({ defaultThemeId: e.target.value })}
               className="w-full px-3.5 py-2 rounded-xl border border-stone-300 text-sm bg-white"
@@ -238,6 +241,7 @@ export function SettingsBackupView({
               Ritmo de Fala ({settings.wordsPerMinute} palavras/min)
             </label>
             <input
+              aria-label="Ritmo de Fala (palavras por minuto)"
               type="range"
               min={90}
               max={180}

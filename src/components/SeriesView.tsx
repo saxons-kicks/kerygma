@@ -166,6 +166,7 @@ export function SeriesView({ seriesList, sermons, onOpenSermon, onCreateSermonIn
                     </div>
                     <button
                       type="button"
+                      aria-label={`Excluir série ${s.title}`}
                       onClick={() => handleDeleteSeries(s)}
                       className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer"
                       title="Excluir série"

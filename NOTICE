@@ -1,0 +1,32 @@
+Kerygma
+Copyright (c) 2026 Mateus Meneses
+Licensed under the MIT License (see LICENSE).
+
+Bundled data
+------------
+Bíblia Livre (BLIVRE)
+- Source: Projeto Bíblia Livre — https://github.com/blivre/BibliaLivre
+- License: Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR)
+  https://creativecommons.org/licenses/by/3.0/br/
+- Distributed in this application as public/bible/blivre.json, unmodified in
+  content apart from structural packaging for offline lookup.
+- Attribution is also embedded in the dataset's own "license" field and shown
+  in the application's Bible resources view.
+
+Third-party libraries
+---------------------
+Runtime and build dependencies keep their own licenses, listed in
+package.json and installed under node_modules. They are not modified or
+relicensed by this project. Notable ones:
+
+- React, React DOM — MIT
+- Dexie, dexie-react-hooks — Apache-2.0
+- vite-plugin-pwa, Workbox — MIT
+- Vite — MIT
+- JSZip — MIT (dual-licensed GPL-3.0)
+- PptxGenJS — MIT
+- jsPDF — MIT
+- lucide-react — ISC
+- Tailwind CSS — MIT
+- Playwright, @axe-core/playwright — Apache-2.0 / MPL-2.0
+- Vitest, fake-indexeddb — MIT / Apache-2.0

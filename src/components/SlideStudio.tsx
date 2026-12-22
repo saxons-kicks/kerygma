@@ -312,6 +312,7 @@ export function SlideStudio({ sermon, onUpdateSermon }: SlideStudioProps) {
                     </button>
                     <button
                       type="button"
+                      aria-label={`Excluir slide ${idx + 1}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         handleDeleteSlide(idx);

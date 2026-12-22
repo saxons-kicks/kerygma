@@ -2,6 +2,7 @@
   "name": "kerygma",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Kerygma — Aplicativo local-first para preparação de sermões, slides, histórico de igrejas e modo púlpito",
   "type": "module",
   "scripts": {

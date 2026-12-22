@@ -133,14 +133,17 @@ function guessMimeFromPath(path: string): string | null {
   return null;
 }
 
-function arrayBufferToBase64(bytes: Uint8Array): string {
-  let binary = '';
-  const chunk = 0x8000;
-  for (let i = 0; i < bytes.length; i += chunk) {
-    binary += String.fromCharCode(...bytes.subarray(i, i + chunk));
-  }
-  if (typeof btoa === 'function') return btoa(binary);
-  return Buffer.from(bytes).toString('base64');
+async function bytesToBase64DataUrl(bytes: Uint8Array, mime: string): Promise<string> {
+  const buffer = new ArrayBuffer(bytes.byteLength);
+  new Uint8Array(buffer).set(bytes);
+  const blob = new Blob([buffer], { type: mime });
+  return new Promise<string>((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () =>
+      reject(reader.error ?? new Error('Falha ao converter imagem para base64'));
+    reader.onload = () => resolve(String(reader.result));
+    reader.readAsDataURL(blob);
+  });
 }
 
 /**
@@ -201,7 +204,7 @@ export async function parsePptxBuffer(
         }
       }
 
-      // Pick largest raster image linked directly from the slide (skip tiny icons when possible, cap at 2.5MB)
+      // Pick largest raster image linked directly from the slide (skip tiny icons when possible, cap at 15MB)
       const imageRels = rels.filter((r) => r.type.toLowerCase().includes('/image'));
       let bestBytes: Uint8Array | null = null;
       let bestMime: string | null = null;
@@ -219,7 +222,7 @@ export async function parsePptxBuffer(
       }
 
       if (bestBytes && bestMime) {
-        primaryImageDataUrl = `data:${bestMime};base64,${arrayBufferToBase64(bestBytes)}`;
+        primaryImageDataUrl = await bytesToBase64DataUrl(bestBytes, bestMime);
         imagesCount++;
       }
     }

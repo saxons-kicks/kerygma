@@ -262,7 +262,7 @@ export function App() {
               <span className="w-2 h-2 rounded-full bg-emerald-400" /> Local-first pronto
             </div>
           )}
-          <p className="text-slate-500">v1.0 • Bíblia BLIVRE offline</p>
+          <p className="text-slate-400">v1.0 • Bíblia BLIVRE offline</p>
         </div>
       </aside>
 
